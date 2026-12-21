@@ -1,0 +1,16 @@
+Package: sampNet
+Type: Package
+Title: Sample-Specific Molecular Networks from Expression Data
+Version: 0.2.0
+Authors@R: person("Zihao", "Chen", email = "215846610+bioUroZC@users.noreply.github.com", role = c("aut", "cre"))
+Description: Constructs sample-specific undirected molecular networks from
+    expression data using MOSSN, SSPGI, SSN, iENA node-network scores, CSN, SWEET, paired SSN, locCSN
+    and expression-pruned or seed-path adaptations (PPIX, Proteinarium).
+    Scores candidate interactions supplied by the user or, for pairwise methods,
+    every measured feature pair.
+License: GPL-3
+Encoding: UTF-8
+Depends: R (>= 3.5.0)
+Imports: stats, utils
+URL: https://github.com/bioUroZC/SampNet
+BugReports: https://github.com/bioUroZC/SampNet/issues

@@ -1,0 +1,41 @@
+citHeader("To cite sampNet in publications, use:")
+
+bibentry(
+  bibtype = "Article",
+  title = "MOSSN: a multi-omics framework for sample-specific protein interaction networks in cancer",
+  author = c(
+    person("Zihao", "Chen"),
+    person("Zhifeng", "Wang"),
+    person("Dmitrij", "Frishman")
+  ),
+  journal = "Bioinformatics Advances",
+  year = "2026",
+  volume = "6",
+  number = "1",
+  pages = "vbag346",
+  doi = "10.1093/bioadv/vbag346",
+  url = "https://doi.org/10.1093/bioadv/vbag346",
+  textVersion = paste(
+    "Chen Z, Wang Z, Frishman D (2026).",
+    "MOSSN: a multi-omics framework for sample-specific protein interaction networks in cancer.",
+    "Bioinformatics Advances 6(1):vbag346.",
+    "doi:10.1093/bioadv/vbag346."
+  )
+)
+
+bibentry(
+  bibtype = "Manual",
+  title = "sampNet: Sample-Specific Molecular Networks from Expression Data",
+  author = person("Zihao", "Chen"),
+  year = "2026",
+  note = "R package version 0.2.0",
+  url = "https://github.com/bioUroZC/SampNet",
+  textVersion = paste(
+    "Chen Z (2026).",
+    "sampNet: Sample-Specific Molecular Networks from Expression Data.",
+    "R package version 0.2.0.",
+    "https://github.com/bioUroZC/SampNet"
+  )
+)
+
+citFooter("Cite the MOSSN paper when using method = \"mossn\". Also cite the paper for each additional scoring method used in the analysis.")
